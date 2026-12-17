@@ -3,7 +3,7 @@ Find the longest methods/functions in a Python file.
 
 Usage:
     python scripts/find_longest_methods.py <path_to_file.py>
-    python scripts/find_longest_methods.py jdxi_editor/ui/editors/pattern/pattern.py
+    python scripts/find_longest_methods.py elmo/ui/editors/pattern/pattern.py
 
 Output: List of methods sorted by length (longest first), with line counts.
 """
